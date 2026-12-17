@@ -3,7 +3,7 @@
 </p>
 <p align="center"><strong>Playable fanfiction · Non-commercial · In development</strong></p>
 <p align="center">
-  <a href="https://discord.gg/jJnGk7tpp">Discord</a> ·
+  <a href="https://discord.gg/gqEu7BnAz">Discord</a> ·
   <a href="https://www.facebook.com/profile.php?id=100080511166841">Facebook</a> ·
   <a href="https://x.com/AgencyElixir">X</a> ·
   <a href="https://www.instagram.com/gisagency/">Instagram</a> ·
@@ -99,7 +99,7 @@ Yes. Follow the community channels below for selected artwork, music and develop
 
 | Platform | Link |
 | :--- | :--- |
-| Discord | [Join the community](https://discord.gg/jJnGk7tpp) |
+| Discord | [Join the community](https://discord.gg/gqEu7BnAz) |
 | Facebook | [Follow our page](https://www.facebook.com/profile.php?id=100080511166841) |
 | X | [@AgencyElixir](https://x.com/AgencyElixir) |
 | Instagram | [@gisagency](https://www.instagram.com/gisagency/) |
