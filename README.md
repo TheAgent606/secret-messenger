@@ -16,7 +16,7 @@
 
 *What if a single conversation could change everything?*
 
-**Secret Messenger** is an independent, non-commercial fan project by Agent 606, inspired by [Mystic Messenger](http://msg.cheritz.com/) by **Cheritz Co., Ltd.** It is a branching interactive visual novel in which your conversations, decisions and relationships determine how an alternate timeline unfolds.
+**Secret Messenger** is an independent, non-commercial fan project by The Agency, inspired by [Mystic Messenger](http://msg.cheritz.com/) by **Cheritz Co., Ltd.** It is a branching interactive visual novel in which your conversations, decisions and relationships determine how an alternate timeline unfolds.
 
 This is playable fanfiction: a new interpretation of a familiar world, rather than a recreation or replacement of the original game. Secret Messenger uses a customized foundation derived from [Mysterious Messenger](https://github.com/shawna-p/mysterious-messenger), the Ren'Py messenger framework created by **shawna-p**.
 
@@ -114,7 +114,7 @@ Yes. Follow the community channels below for selected artwork, music and develop
 | **Cheritz Co., Ltd.** | Developer of the original **Mystic Messenger** — the world, characters and creative inspiration behind this fan project. [Official game website](http://msg.cheritz.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.Cheritz.MysticMessenger) · [App Store](https://apps.apple.com/us/app/mystic-messenger/id1116027365) |
 | **[shawna-p](https://github.com/shawna-p)** | Creator of **Mysterious Messenger**, the original Ren'Py messenger framework that provided the technical foundation for Secret Messenger. [Original repository](https://github.com/shawna-p/mysterious-messenger) · [Documentation](https://mysterious-messenger.readthedocs.io/en/stable/) · [MIT license](https://github.com/shawna-p/mysterious-messenger/blob/master/LICENSE) (Copyright © 2021 shawna-p). |
 | **Ren'Py** | The visual novel engine and its community. [Official website](https://www.renpy.org/) |
-| **Agent 606** | Secret Messenger fan project team: alternate story, project-specific development, interface, artwork and creative production. |
+| **The Agency (Agent 606 & Agent Flare)** | Secret Messenger fan project team: alternate story, project-specific development, interface, artwork and creative production. |
 
 A heartfelt thank you to Cheritz for creating a world that continues to inspire us, and to shawna-p for creating and sharing the messenger framework that made this project possible. We also thank the fans who continue to support the original game and its community.
 
